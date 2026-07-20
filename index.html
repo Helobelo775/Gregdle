@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>GTNH Machine-dle (Abbreviation Update)</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrapper">
+    <div class="title-row">
+        <img src="logo.webp" alt="Gregdle logo" class="title-logo">
+        <h1>Gregdle</h1>
+    </div>
+    
+    <div class="search-container">
+        <div class="input-box-wrapper">
+            <input type="text" id="machineInput" placeholder="E.g. Electric Blast Furnace, EBF" autocomplete="off" oninput="filterInput()">
+            <div id="suggestions" class="suggestions-box"></div>
+        </div>
+        <button id="submitBtn" onclick="submitGuess()">Guess</button>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Machine</th>
+                <th>First Tier</th>
+                <th>Structure</th>
+                <th>Purpose</th>
+                <th>Size</th>
+                <th>Coils</th>
+                <th>Input Type</th>
+                <th>Output Type</th>
+            </tr>
+        </thead>
+        <tbody id="gridBody"></tbody>
+    </table>
+    <div id="statusOutput" class="status"></div>
+    <button id="resetBtn" class="reset-btn" onclick="startNewGame()">Play Again</button>
+</div>
+
+<script src="db.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
